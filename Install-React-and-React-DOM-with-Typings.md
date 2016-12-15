@@ -13,7 +13,9 @@ npm install --save @types/react
 npm install --save @types/react-dom
 
 
-# Not all Libraries Have Typings
+## Not all Libraries Have Typings
+
+If a library you are using does not have typings on NPM, these will need to be added manually.
 
 
 
