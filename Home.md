@@ -144,4 +144,4 @@ Webpack(configured globally) will bundle the the TypeScript, ts-loader will tran
 
 
 
-
+# [NEXT>](https://github.com/gabrielrasdale/react-typescript-webpack/wiki/Install-React-and-React-DOM-with-Typings)
