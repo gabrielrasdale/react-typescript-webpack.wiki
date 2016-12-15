@@ -138,5 +138,10 @@ When transpiled it looks like this within the app.js:
 /***/ }
 ```
 
+## Summary
+
+Webpack(configured globally) will bundle the the TypeScript, ts-loader will transpile the TypeScript to es5 and set the entry point for the application.
+
+
 
 
