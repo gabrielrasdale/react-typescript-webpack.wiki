@@ -1,1 +1,16 @@
-TypeScript
+# Long story short...
+
+When using external libraries like NPM packages, TypeScript requies the definitions for the library. In the past this was a painful process, since TypeScript 2.0 this is now managed by NPM. In order to install the libraries we require to use React, enter the following at the command prompt:
+
+npm install --save react 
+npm install --save react-dom
+
+If the project was developed using es5.es6, this is all we would need.
+
+However TypeScript requires the typings, again use NPM to install:
+
+npm install --save @types/react
+npm install --save @types/react-dom
+
+
+
