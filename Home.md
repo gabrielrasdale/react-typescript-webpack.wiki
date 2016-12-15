@@ -32,6 +32,22 @@ module.exports = {
 }
 ```
 
+On a very, very basic level of understanding this is what happens when you run webpack on this project:
+
+     1. Bundles all the TypeScript files into one file called app.js which has been transpiled to es5.
+     2. Sets the entry point for the appliction.
+
+The [ts-loader](https://www.npmjs.com/package/ts-loader) is what transpiles the TypeScript code to es5. It uses the        same config as the TypeScript compiler, the tsconfig.json file:
+```
+{
+    "compilerOptions":{
+        "target": "es5",
+        "jsx":"react",
+        "moduleResolution":"classic",
+        "sourceMap" : true
+    }
+}
+```
 
 
 
