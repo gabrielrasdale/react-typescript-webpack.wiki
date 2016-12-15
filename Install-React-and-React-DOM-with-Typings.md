@@ -5,7 +5,7 @@ When using external libraries like NPM packages, TypeScript requies the definiti
 npm install --save react 
 npm install --save react-dom
 
-If the project was developed using es5.es6, this is all we would need.
+If the project was developed using es5,es6..., this is all we would need.
 
 However TypeScript requires the typings, again use NPM to install:
 
