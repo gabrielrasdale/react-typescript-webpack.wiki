@@ -15,7 +15,9 @@ npm install --save @types/react-dom
 
 ## Not all Libraries Have Typings
 
-If a library you are using does not have typings on NPM, these will need to be added manually.
+If a library you are using does not have typings on NPM, these will need to be added manually. Click the link below to see how typings can be added:
+
+[Add Typings Manually >](https://github.com/gabrielrasdale/react-typescript-webpack/wiki/Add-Typings-Manually)
 
 
 
