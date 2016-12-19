@@ -22,9 +22,36 @@ declare module "youtube-api-search" {
 }
 ```
 
+This definition covers the "youtube-api-search" module:
+```
+var axios = require('axios');
 
+var ROOT_URL = 'https://www.googleapis.com/youtube/v3/search';
 
+module.exports = function (options, callback) {
+  if (!options.key) {
+    throw new Error('Youtube Search expected key, received undefined');
+  }
 
+  var params = {
+    part: 'snippet',
+    key: options.key,
+    q: options.term,
+    type: 'video'
+  };
+
+  axios.get(ROOT_URL, { params: params })
+    .then(function(response) {
+      if (callback) { callback(response.data.items); }
+    })
+    .catch(function(error) {
+      console.error(error);
+    });
+};
+
+```
+
+We keep the same [export syntax](https://www.typescriptlang.org/docs/handbook/modules.html#export--and-import--require) in the definition as the module itself
 
 
 
