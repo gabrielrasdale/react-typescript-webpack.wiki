@@ -1,0 +1,1 @@
+# How to Add Typings Manually in a Project
